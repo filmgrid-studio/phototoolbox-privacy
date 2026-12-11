@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Photo Toolbox</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f242c;
+      --muted: #5b6472;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1216;
+        --card: #181c22;
+        --text: #e7ebf0;
+        --muted: #9aa4b2;
+        --accent: #60a5fa;
+        --border: #28303b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 0;
+    }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .lang-switch button {
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      padding: 6px 14px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: -12px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 1.12rem;
+      margin-top: 26px;
+      margin-bottom: 8px;
+    }
+    p, li {
+      font-size: 0.96rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .highlight {
+      background: rgba(37, 99, 235, 0.08);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 6px;
+      margin: 16px 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .hidden { display: none; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar">
+      <h1 class="brand" id="page-title">Photo Toolbox – Privacy Policy</h1>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-zh" onclick="setLang('zh')">繁體中文</button>
+      </div>
+    </div>
+
+    <!-- English Version -->
+    <section id="content-en">
+      <p class="meta">Effective Date: December 11, 2026 &nbsp;|&nbsp; Package: <code>com.filmgrid.phototoolbox</code></p>
+
+      <div class="highlight">
+        <strong>Summary:</strong> Photo Toolbox works <strong>100% offline</strong>. We do not collect, store, transmit, or share your photos or personal information on any server.
+      </div>
+
+      <h2>1. Data Collection &amp; Usage</h2>
+      <p>Photo Toolbox does not require user registration and does not collect any personally identifiable information (PII), analytics, crash telemetry, or tracking identifiers. All photo editing, stitching, splitting, framing, and EXIF reading occur strictly locally on your device.</p>
+
+      <h2>2. Photos, EXIF Metadata &amp; Device Permissions</h2>
+      <ul>
+        <li><strong>Photo &amp; Media Access:</strong> Used solely when you explicitly select photos to edit or choose to save exported images back to your device gallery.</li>
+        <li><strong>EXIF Metadata:</strong> Camera metadata (such as model, aperture, shutter speed, ISO, and capture date) is read locally only when you apply an EXIF frame and never leaves your device.</li>
+        <li><strong>Clipboard &amp; System Share:</strong> Used only when you tap "Copy" or "Share" to place an edited image onto your device clipboard or hand it to another app you choose. Temporary clipboard cache files remain private inside the app's local cache directory.</li>
+      </ul>
+
+      <h2>3. Third-Party Services</h2>
+      <p>This version of Photo Toolbox operates completely offline and does not integrate third-party analytics or external cloud processing services. If future versions introduce optional third-party services (such as advertising), this Privacy Policy will be updated transparently prior to release.</p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>Because Photo Toolbox collects no personal data from any user, it does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction).</p>
+
+      <h2>5. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Any revisions will be posted on this page with an updated effective date.</p>
+
+      <h2>6. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact the developer at: <a href="mailto:hkwongai@gmail.com">hkwongai@gmail.com</a></p>
+    </section>
+
+    <!-- Traditional Chinese Version -->
+    <section id="content-zh" class="hidden">
+      <p class="meta">生效日期：2026 年 12 月 11 日 &nbsp;|&nbsp; 套件名稱：<code>com.filmgrid.phototoolbox</code></p>
+
+      <div class="highlight">
+        <strong>重點摘要：</strong>Photo Toolbox 為 <strong>100% 離線運作</strong>工具。本應用程式不會蒐集、儲存、上傳或分享您的任何相片與個人資料至任何伺服器。
+      </div>
+
+      <h2>1. 資料蒐集與使用</h2>
+      <p>Photo Toolbox 無需註冊帳號，亦不會蒐集任何個人身分資訊、使用分析資料、當機遙測數據或廣告追蹤識別碼。所有相片拼接、半格分割、調色、馬賽克遮擋、相框渲染與 EXIF 讀取皆完全於您的裝置本地端完成。</p>
+
+      <h2>2. 相片、EXIF 資訊與裝置權限說明</h2>
+      <ul>
+        <li><strong>相片與媒體存取：</strong>僅在您主動選取相片進行編輯，或點擊將成品儲存回裝置相簿時使用。</li>
+        <li><strong>EXIF 拍攝資訊：</strong>僅於您套用 EXIF 相框時在本地讀取相片內的機身、光圈、快門、ISO 與拍攝日期，絕不傳送至外部網路。</li>
+        <li><strong>剪貼簿與系統分享：</strong>僅在您主動點擊「複製」或「分享」時，將成品圖片寫入本機剪貼簿或交由您指定的應用程式處理；暫存圖片僅保留於本機應用程式快取目錄中。</li>
+      </ul>
+
+      <h2>3. 第三方服務</h2>
+      <p>本版本 Photo Toolbox 完全離線運作，未整合任何第三方數據分析或雲端影像處理服務。未來若於更新版本導入第三方服務（例如廣告），本隱私權政策將於發佈前同步更新並清楚揭露。</p>
+
+      <h2>4. 兒童隱私權</h2>
+      <p>由於本應用程式不蒐集任何使用者的個人資料，因此亦不會蒐集 13 歲以下（或當地法定年齡以下）兒童的個人資訊。</p>
+
+      <h2>5. 隱私權政策修訂</h2>
+      <p>我們可能會視功能更新不定期修訂本隱私權政策。任何更新內容皆會公佈於本頁面並註明最新生效日期。</p>
+
+      <h2>6. 聯絡我們</h2>
+      <p>如對本隱私權政策有任何疑問，請透過以下電子郵件聯繫開發者：<a href="mailto:hkwongai@gmail.com">hkwongai@gmail.com</a></p>
+    </section>
+
+    <footer>
+      &copy; 2026 Photo Toolbox. All rights reserved.
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isEn = lang === 'en';
+      document.getElementById('content-en').classList.toggle('hidden', !isEn);
+      document.getElementById('content-zh').classList.toggle('hidden', isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+      document.getElementById('btn-zh').classList.toggle('active', !isEn);
+      document.getElementById('page-title').textContent = isEn
+        ? 'Photo Toolbox – Privacy Policy'
+        : 'Photo Toolbox – 隱私權政策';
+      document.documentElement.lang = isEn ? 'en' : 'zh-Hant';
+    }
+  </script>
+</body>
+</html>
